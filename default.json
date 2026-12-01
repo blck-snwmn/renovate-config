@@ -73,6 +73,34 @@
       "automerge": true
     },
     {
+      "description": "Automerge minor updates of test and lint tools in devDependencies (build and deploy tools such as wrangler, cf and vite plugins stay manual)",
+      "matchDepTypes": ["devDependencies"],
+      "matchPackageNames": [
+        "vitest",
+        "@vitest/**",
+        "@cloudflare/vitest-plugin",
+        "playwright",
+        "@playwright/test",
+        "jsdom",
+        "happy-dom",
+        "typescript",
+        "knip",
+        "@stryker-mutator/**",
+        "textlint",
+        "textlint-rule-*",
+        "@textlint/**"
+      ],
+      "matchUpdateTypes": ["minor"],
+      "automerge": true
+    },
+    {
+      "description": "Automerge minor updates of pytest and its plugins",
+      "matchDatasources": ["pypi"],
+      "matchPackageNames": ["pytest", "pytest-*"],
+      "matchUpdateTypes": ["minor"],
+      "automerge": true
+    },
+    {
       "description": "Keep requires-python as a range, the same way engines is handled",
       "matchDepTypes": ["requires-python"],
       "rangeStrategy": "auto"
