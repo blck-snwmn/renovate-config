@@ -89,6 +89,13 @@
       "matchDatasources": ["npm"],
       "matchUpdateTypes": ["major", "minor", "patch"],
       "minimumReleaseAge": "7 days"
+    },
+    {
+      "description": "Update cf, wrangler and the Cloudflare Vite plugin together and merge by hand: cf needs a matching wrangler (cf 1.0.0-rc.0 needs wrangler 4.163.0+), and a deploy breaks when only one of them moves",
+      "matchPackageNames": ["cf", "wrangler", "@cloudflare/vite-plugin"],
+      "groupName": "cf and wrangler",
+      "separateMinorPatch": false,
+      "automerge": false
     }
   ]
 }
