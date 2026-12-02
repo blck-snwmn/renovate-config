@@ -25,12 +25,9 @@
       "postUpdateOptions": ["gomodTidy", "gomodUpdateImportPaths"]
     },
     {
+      "description": "Dedupe npm and pnpm lockfiles; each option only runs for its own lockfile",
       "matchManagers": ["npm"],
-      "postUpdateOptions": ["npmDedupe"]
-    },
-    {
-      "matchManagers": ["pnpm"],
-      "postUpdateOptions": ["pnpmDedupe"]
+      "postUpdateOptions": ["npmDedupe", "pnpmDedupe"]
     },
     {
       "description": "Automerge minor updates of tools managed by aqua",
