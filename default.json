@@ -59,6 +59,7 @@
         "oxlint",
         "oxfmt",
         "oxlint-tsgolint",
+        "tsrs",
         "ruff",
         "pnpm",
         "@types/**",
