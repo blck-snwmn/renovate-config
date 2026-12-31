@@ -25,6 +25,13 @@
       "postUpdateOptions": ["gomodTidy", "gomodUpdateImportPaths"]
     },
     {
+      "description": "Bump the go directive in go.mod: Renovate treats it as a minimum and leaves it as is by default, but CI installs the Go version written there, so without this CI keeps running an old Go without its security fixes",
+      "matchManagers": ["gomod"],
+      "matchDepNames": ["go"],
+      "matchDepTypes": ["golang"],
+      "rangeStrategy": "bump"
+    },
+    {
       "description": "Dedupe npm and pnpm lockfiles; each option only runs for its own lockfile",
       "matchManagers": ["npm"],
       "postUpdateOptions": ["npmDedupe", "pnpmDedupe"]
